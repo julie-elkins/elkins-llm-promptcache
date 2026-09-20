@@ -8,13 +8,17 @@ Scope is finer than "the account", and it matters when a cache mysteriously neve
 
 ## Install
 
-Both SDKs are optional and imported lazily — install only what you use:
+Not on PyPI — install from git, and pin a tag so a consumer's behaviour doesn't change
+when this repo does. Both SDKs are optional and imported lazily, so install only the
+extra you use:
 
 ```bash
-uv add "elkins-llm-promptcache[anthropic]"   # personal Anthropic API path
-uv add "elkins-llm-promptcache[bedrock]"     # Amazon Bedrock path
-uv add "elkins-llm-promptcache[all]"         # both
+uv add "elkins-llm-promptcache[anthropic] @ git+https://github.com/julie-elkins/elkins-llm-promptcache@v0.4.0"
+uv add "elkins-llm-promptcache[bedrock] @ git+https://github.com/julie-elkins/elkins-llm-promptcache@v0.4.0"
+uv add "elkins-llm-promptcache[all] @ git+https://github.com/julie-elkins/elkins-llm-promptcache@v0.4.0"
 ```
+
+`[anthropic]` is the direct-API path, `[bedrock]` the Amazon Bedrock path, `[all]` both.
 
 From another local project, during development:
 
